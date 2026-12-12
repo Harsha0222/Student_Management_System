@@ -1,0 +1,15 @@
+# Compiled output and local libraries
+out/
+lib/
+*.class
+*.jar
+
+# Local database credentials (never commit secrets)
+db.properties
+
+# IDE & OS files
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

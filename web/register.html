@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account - Student Management System</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="auth-wrapper">
+    <div class="auth-card">
+      <h1>Create Account</h1>
+      <p class="auth-subtitle">Student Management System</p>
+
+      <div id="registerError" class="alert alert-error hidden"></div>
+
+      <form id="registerForm" autocomplete="off">
+        <div class="auth-field">
+          <label for="username">Username</label>
+          <input id="username" name="username" type="text" required minlength="3" maxlength="30"
+                 placeholder="3-30 chars (letters, numbers, _ . -)">
+        </div>
+
+        <div class="auth-field">
+          <label for="password">Password</label>
+          <div class="password-row">
+            <input id="password" name="password" type="password" required minlength="6"
+                   placeholder="At least 6 characters">
+            <button id="togglePassword" class="toggle-btn" type="button">Show</button>
+          </div>
+        </div>
+
+        <div class="auth-field">
+          <label for="confirmPassword">Confirm Password</label>
+          <div class="password-row">
+            <input id="confirmPassword" name="confirmPassword" type="password" required minlength="6"
+                   placeholder="Re-enter password">
+            <button id="toggleConfirm" class="toggle-btn" type="button">Show</button>
+          </div>
+        </div>
+
+        <button class="btn btn-primary full-width" type="submit">Create Account</button>
+      </form>
+
+      <div class="auth-footer">
+        Already have an account? <a href="/login.html">Sign In</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/register.js"></script>
+</body>
+</html>

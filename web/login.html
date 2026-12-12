@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In - Student Management System</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="auth-wrapper">
+    <div class="auth-card">
+      <h1>Sign In</h1>
+      <p class="auth-subtitle">Student Management System</p>
+
+      <div id="loginSuccess" class="alert alert-success hidden"></div>
+      <div id="loginError" class="alert alert-error hidden"></div>
+
+      <form id="loginForm" autocomplete="off">
+        <div class="auth-field">
+          <label for="username">Username</label>
+          <input id="username" name="username" type="text" required placeholder="Enter username">
+        </div>
+
+        <div class="auth-field">
+          <label for="password">Password</label>
+          <div class="password-row">
+            <input id="password" name="password" type="password" required placeholder="Enter password">
+            <button id="togglePassword" class="toggle-btn" type="button">Show</button>
+          </div>
+        </div>
+
+        <button class="btn btn-primary full-width" type="submit">Sign In</button>
+      </form>
+
+      <div class="auth-footer">
+        Don't have an account? <a href="/register.html">Create Account</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/login.js"></script>
+</body>
+</html>
