@@ -1,4 +1,0 @@
-# Copy this file to db.properties for local runs (do not commit db.properties)
-db.url=jdbc:mysql://localhost:3306/student_db?useSSL=false
-db.username=root
-db.password=your_mysql_password
