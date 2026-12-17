@@ -23,7 +23,6 @@ A Java and MySQL application for managing student records using JDBC. It support
 - `src/com/sms/web/` - Embedded HTTP server and JSON helpers
 - `web/` - HTML, CSS, and JavaScript pages (`register.html`, `login.html`, `index.html`, `logout.html`)
 - `sql/schema.sql` - SQL script for `student_db` (`students` and `users` tables)
-- `db.properties.example` - Sample database configuration file
 
 ## Requirements
 
@@ -43,7 +42,7 @@ mysql -u root -p < sql/schema.sql
 
 ### 2. Configure Database Credentials
 
-Copy `db.properties.example` to `db.properties` and enter your MySQL username and password:
+Create a `db.properties` file in the project folder and enter your MySQL username and password:
 
 ```properties
 db.url=jdbc:mysql://localhost:3306/student_db?useSSL=false
